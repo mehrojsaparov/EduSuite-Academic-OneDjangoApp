@@ -3,7 +3,7 @@
 Bu repo EduSuite platformasining **Academic** qismini amalga oshiradi: Branches, Courses,
 Rooms, Teachers, Students, Groups, Attendance, Waiting List.
 
-Barcha endpointlar `/api/academic/v1/...` prefiksi ostida ishlaydi (siz bergan spetsifikatsiyaga mos).
+Barcha endpointlar `/api/academic/v1/...` prefiksi ostida ishlaydi.
 
 ## 1. O'rnatish
 
@@ -84,9 +84,3 @@ curl -X POST http://127.0.0.1:8000/api/academic/v1/branches/ \
   -d '{"name":"Chilonzor filiali","address":"Toshkent","phone":"+998901112233"}'
 ```
 
-## 6. Keyingi qadamlar (agar kerak bo'lsa aytasiz — qo'shib beraman)
-
-- Autentifikatsiya/ruxsatlar (JWT yoki SimpleJWT, branch bo'yicha permission).
-- `Enrollment` uchun alohida CRUD endpoint (hozir faqat `enroll` orqali yaratiladi).
-- Swagger/OpenAPI hujjatlari (`drf-spectacular`).
-- Testlar (`pytest-django`).
